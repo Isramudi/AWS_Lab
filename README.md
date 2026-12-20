@@ -29,3 +29,4 @@ make apply LAYER=03-compute
 # 4. Bersihkan seluruh resource setelah selesai belajar
 make destroy-all
 ```
+# AWS_Lab
