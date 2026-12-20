@@ -1,0 +1,26 @@
+# Direktori lokal Terraform
+**/.terraform/*
+
+# File state lokal & backup
+*.tfstate
+*.tfstate.*
+
+# File plan (dapat memuat data sensitif)
+tfplan
+*.tfplan
+
+# Log crash & override lokal
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Kredensial & variabel rahasia
+*.secret.tfvars
+*.auto.tfvars
+.env
+.env.*
+.aws/
+.DS_Store
