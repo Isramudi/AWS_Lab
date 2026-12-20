@@ -4,7 +4,7 @@ terraform {
   backend "s3" {
     bucket       = "tf-lab-state-sg-acc82856"
     key          = "lab/03-compute/terraform.tfstate"
-    region       = "ap-southeast-1"
+    region       = "ap-southeast-2"
     encrypt      = true
     use_lockfile = true
   }

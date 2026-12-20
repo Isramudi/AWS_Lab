@@ -1,0 +1,27 @@
+terraform-aws-lab/
+├── Makefile
+├── .gitignore
+├── bootstrap/
+│   └── main.tf
+├── modules/
+│   ├── network/
+│   │   ├── variables.tf
+│   │   ├── main.tf
+│   │   └── outputs.tf
+│   └── compute/
+│       ├── variables.tf
+│       ├── main.tf
+│       └── outputs.tf
+└── environments/
+    └── lab/
+        ├── 01-network/
+        │   ├── backend.tf
+        │   ├── providers.tf
+        │   ├── main.tf
+        │   └── outputs.tf
+        └── 03-compute/
+            ├── backend.tf
+            ├── providers.tf
+            ├── remote_state.tf
+            ├── main.tf
+            └── outputs.tf
